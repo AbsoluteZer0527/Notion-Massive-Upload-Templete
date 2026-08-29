@@ -1,0 +1,13 @@
+# secrets / local config
+secrets_local.py
+.env
+
+# Apple Notes export dropped in from the Mac (big binaries)
+Archive/
+notes_export/
+.media_cache/
+.upload_state.json
+
+# python
+__pycache__/
+*.pyc
